@@ -72,6 +72,10 @@ curl -s -X POST "https://quake.360.net/api/v3/search/quake_service" \
 
 更多字段和用法详见 [SKILL.md](./SKILL.md)
 
+## 截图
+
+![image-20260318165012571](./assets/image-20260318165012571.png)
+
 ## 许可证
 
 [MIT License](./LICENSE)
